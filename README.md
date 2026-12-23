@@ -180,6 +180,18 @@ Durable, distributed, and cloud-agnostic queue for Node.js. Supports multiple ba
 
 </td>
 </tr>
+<tr>
+<td width="100%">
+
+### [Primitive](https://github.com/primitivesystemsdev/typescript-sdk)
+![Stars](https://img.shields.io/github/stars/primitivesystemsdev/typescript-sdk?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/primitivesystemsdev/typescript-sdk?style=flat-square)
+![Self-Hostable](https://img.shields.io/badge/Self--Hostable-❌-red?style=flat-square)
+
+TypeScript SDK for running background jobs on a hosted service from Node.js. Save a request key before submitting a job to recover its run ID after a lost response.
+
+</td>
+</tr>
 </table>
 
 ## Contributing
